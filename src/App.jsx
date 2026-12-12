@@ -4167,12 +4167,12 @@ const EVAL_CATALOG = [
   {
     id: 'natures',
     title: 'Problèmes et représentations',
-    subtitle: 'Rappels : médiatrices, centres, triangles particuliers.',
+    subtitle: 'Problème selon Brun, fausses représentations selon Charnay.',
   },
   {
     id: 'phrases',
     title: 'Programmes et cycles',
-    subtitle: 'Graphèmes, phonogrammes, morphogrammes, logogrammes et erreurs.',
+    subtitle: 'Objectifs à apparier, caractéristiques des cycles 1, 2 et 3.',
   },
   {
     id: 'general',
@@ -4587,8 +4587,8 @@ export default function App() {
                     </h1>
                     <p className="text-xs sm:text-sm text-stone-500 mt-1">
                       {topic === 'natures'
-                        ? '5 mots variables, 5 mots invariables, exercices sur ardoise et pièges classiques.'
-                        : 'Les 3 types obligatoires, les 4 couples de formes opposées et la forme emphatique.'}
+                        ? 'Définition de Jean Brun, fausses représentations de Roland Charnay, phases de séance.'
+                        : 'Objectifs des programmes, activités à apparier, spécificités des cycles 1, 2 et 3.'}
                     </p>
                   </div>
                   <div className="flex items-center justify-between text-sm text-stone-500">
@@ -5709,8 +5709,8 @@ function SheetsView({ topic }) {
               </div>
             </div>
           </div>
-          {renderGroup('I. Polygones et parallélogrammes', 'text-indigo-600', 'type')}
-          {renderGroup('II. Reconnaître, démontrer et angles', 'text-emerald-600', 'forme')}
+          {renderGroup('I. Objectifs et appariement', 'text-indigo-600', 'type')}
+          {renderGroup('II. Cycles 1, 2 et 3 et domaines', 'text-emerald-600', 'forme')}
         </>
       )}
 
@@ -6454,7 +6454,7 @@ QUESTION: La consigne courte
 PHRASE: La phrase complète avec le mot cible entouré de ==mot== si pertinent (facultatif si question pure de cours ou portant sur toute la phrase)
 OPTIONS: Choix 1 | Choix 2 | Choix 3 | Choix 4
 REPONSE: 0
-NATURE: Nom de la notion travaillée (ex: Pronom, Type impératif, Forme emphatique...)
+NATURE: Nom de la notion travaillée (ex: Problème selon Brun, Cycle 2, Objectif...)
 EXPLICATION: Explication claire et rigoureuse + test infaillible pour retenir
 [[/QCM]]
 (REPONSE est l'index 0, 1, 2 ou 3 de la bonne réponse dans OPTIONS. Vérifie toujours que REPONSE correspond exactement au bon choix !)`;
