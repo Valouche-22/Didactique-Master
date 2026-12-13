@@ -64,6 +64,8 @@ import {
 // ============================================================================
 // DidactiMaître — données : problèmes et représentations / programmes et cycles
 // ============================================================================
+// DidactiMaître — données : problèmes et représentations / programmes et cycles
+// ============================================================================
 
 const NATURES_SHEETS = [
   {
@@ -349,7 +351,7 @@ const STEPS_DATA = [
         "type": "memo",
         "tag": "Mémo — Étape 1",
         "title": "La définition de Jean Brun",
-        "body": "• Un problème se compose de TROIS éléments.\n• 1. Une SITUATION INITIALE comportant un BUT à atteindre.\n• 2. Une SUITE D'ACTIONS ou d'opérations que le sujet doit réaliser pour arriver à ce but.\n• 3. Un RAPPORT entre le sujet et la situation : la solution ne saute pas aux yeux, elle n'est pas connue tout de suite, mais elle reste possible à construire par la réflexion ou l'action.",
+        "body": "• L'essentiel : un problème n'est pas un exercice dont on connaît déjà la méthode.\n• Selon Jean Brun, un problème réunit TROIS éléments.\n• 1. Une SITUATION INITIALE, avec un BUT à atteindre.\n• Ex. : trouver combien de billes il reste.\n• 2. Une SUITE D'ACTIONS ou d'opérations à réaliser pour atteindre ce but.\n• Ex. : manipuler, essayer, schématiser, calculer.\n• 3. Un RAPPORT entre le sujet et la situation : la solution ne saute pas aux yeux.\n• Elle n'est pas connue tout de suite...\n• ...mais elle reste possible à construire, par la réflexion ou l'action.\n• À retenir : but + actions + solution pas évidente, mais possible à construire.",
         "tip": "But, actions, solution pas évidente mais possible."
       },
       {
@@ -470,13 +472,13 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "definition_brun",
         "title": "Exercice sur ardoise — Définition de Brun",
-        "prompt": "Écris de mémoire les trois éléments d'un problème selon Jean Brun.",
+        "prompt": "De mémoire, écris la définition de Jean Brun, en trois points numérotés :\n1. Le point de départ, et ce qu'il comporte.\n2. Ce que le sujet doit réaliser pour arriver au but.\n3. Le rapport entre le sujet et la solution.",
         "checklist": [
           "1. Situation initiale comportant un but à atteindre",
           "2. Suite d'actions ou d'opérations à réaliser pour arriver au but",
           "3. Solution qui ne saute pas aux yeux, pas connue tout de suite, mais possible à construire par la réflexion ou l'action"
         ],
-        "tip": "Page blanche : écris d'abord, vérifie ensuite."
+        "tip": "Page blanche : écris les trois points d'abord, vérifie ensuite. But, actions, solution pas évidente."
       }
     ]
   },
@@ -488,8 +490,8 @@ const STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 2",
-        "title": "Charnay, les deux premières idées fausses",
-        "body": "• Roland Charnay liste des FAUSSES REPRÉSENTATIONS de la résolution de problèmes, que les élèves peuvent intégrer.\n• 1. « Un problème est forcément numérique. » FAUX : il peut être géométrique, logique, de construction...\n• 2. « Un problème a toujours une solution et l'enseignant la connaît. » FAUX : un problème peut ne pas avoir de solution.",
+        "title": "Charnay : idées fausses n°1 et n°2",
+        "body": "• L'essentiel : certaines idées reçues sur les problèmes sont fausses, et elles peuvent bloquer les élèves.\n• Roland Charnay les appelle des FAUSSES REPRÉSENTATIONS.\n• Les élèves peuvent les intégrer.\n• Idée fausse n°1 : « Un problème est forcément numérique. »\n• FAUX : il peut être géométrique, logique ou de construction.\n• Ex. : construire une boîte par pliage, sans nombre au départ.\n• Idée fausse n°2 : « Un problème a toujours une solution, et l'enseignant la connaît. »\n• FAUX : un problème peut ne pas avoir de solution.\n• Et l'enseignant ne la connaît pas forcément à l'avance.\n• À retenir : ni forcément numérique, ni toujours une solution connue.",
         "tip": "Ni forcément numérique, ni toujours une solution."
       },
       {
@@ -607,12 +609,12 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "fausses_representations",
         "title": "Exercice sur ardoise — Charnay, début",
-        "prompt": "Écris de mémoire les deux premières fausses représentations selon Charnay, et pourquoi elles sont fausses.",
+        "prompt": "De mémoire, écris les deux premières fausses représentations de Charnay, numérotées :\n1. L'idée fausse sur la nature d'un problème, puis pourquoi elle est fausse, avec un exemple.\n2. L'idée fausse sur la solution, puis pourquoi elle est fausse.",
         "checklist": [
-          "« Un problème est forcément numérique » : faux, il peut être géométrique, logique, de construction",
-          "« Un problème a toujours une solution et l'enseignant la connaît » : faux, il peut ne pas avoir de solution"
+          "1. « Un problème est forcément numérique » : faux, il peut être géométrique, logique ou de construction (ex. construire une boîte par pliage)",
+          "2. « Un problème a toujours une solution et l'enseignant la connaît » : faux, il peut ne pas avoir de solution, et l'enseignant ne la connaît pas forcément"
         ],
-        "tip": "Page blanche : écris d'abord, vérifie ensuite."
+        "tip": "Page blanche : écris d'abord, vérifie ensuite. Pour chaque idée : l'idée reçue, puis « faux, car... »."
       }
     ]
   },
@@ -624,8 +626,8 @@ const STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 3",
-        "title": "Charnay, les deux autres idées fausses",
-        "body": "• 3. « Pour trouver la solution, il faut faire une ou des opérations à partir de TOUS les nombres fournis dans l'énoncé. » FAUX : une donnée peut être inutile.\n• 4. « Pour trouver la solution, il n'y a qu'UNE démarche possible. » FAUX : plusieurs démarches peuvent aboutir.\n• Ces représentations peuvent être intégrées par les élèves et bloquer leur recherche.",
+        "title": "Charnay : idées fausses n°3 et n°4",
+        "body": "• L'essentiel : deux autres idées reçues peuvent bloquer la recherche des élèves.\n• Idée fausse n°3 : « Il faut faire des opérations à partir de TOUS les nombres de l'énoncé. »\n• FAUX : un nombre peut être inutile.\n• Ex. : additionner tous les nombres présents n'est pas une démarche.\n• Idée fausse n°4 : « Il n'y a qu'UNE démarche possible. »\n• FAUX : plusieurs démarches peuvent aboutir.\n• Ex. : un schéma, des essais, la manipulation ou un calcul.\n• Ces idées peuvent être intégrées par les élèves...\n• ...et bloquer leur recherche.\n• À retenir : pas tous les nombres, pas une seule démarche.",
         "tip": "Pas tous les nombres, pas une seule démarche."
       },
       {
@@ -744,14 +746,14 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "fausses_representations",
         "title": "Exercice sur ardoise — Charnay complet",
-        "prompt": "Écris de mémoire les quatre fausses représentations selon Roland Charnay.",
+        "prompt": "De mémoire, écris les quatre fausses représentations de Charnay, dans l'ordre, en quatre lignes numérotées. Écris seulement les idées reçues, sans les expliquer :\n1. Celle sur la nature d'un problème.\n2. Celle sur la solution.\n3. Celle sur les nombres de l'énoncé.\n4. Celle sur la démarche.",
         "checklist": [
-          "Un problème est forcément numérique",
-          "Un problème a toujours une solution et l'enseignant la connaît",
-          "Il faut faire des opérations à partir de tous les nombres de l'énoncé",
-          "Il n'y a qu'une démarche possible"
+          "1. Un problème est forcément numérique",
+          "2. Un problème a toujours une solution et l'enseignant la connaît",
+          "3. Il faut faire des opérations à partir de tous les nombres de l'énoncé",
+          "4. Il n'y a qu'une démarche possible"
         ],
-        "tip": "Page blanche : écris d'abord, vérifie ensuite."
+        "tip": "Page blanche : quatre lignes, dans l'ordre. Numérique, solution, tous les nombres, une démarche."
       }
     ]
   },
@@ -763,8 +765,8 @@ const STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 4",
-        "title": "Phases et rôles",
-        "body": "• PHASES : mise en route et appropriation, recherche et manipulation, mise en commun et synthèse, structuration, entraînement, évaluation, transfert.\n• ENSEIGNANT : dévolution (l'élève s'approprie la situation), institutionnalisation (relier les connaissances construites aux savoirs reconnus).\n• ÉLÈVES : action, formulation, validation.",
+        "title": "Une séance : les phases, puis les rôles",
+        "body": "• L'essentiel : une séance suit un ordre de phases, et chacun y a son rôle.\n• D'abord, les PHASES, dans l'ordre :\n• 1. Mise en route et appropriation : entrer dans la situation, comprendre le but.\n• 2. Recherche et manipulation : essayer, franchir un obstacle.\n• 3. Mise en commun et synthèse : confronter les procédures, pas seulement donner la réponse.\n• 4. Structuration : trace écrite, apport de l'enseignant.\n• 5. Entraînement : automatiser les savoirs.\n• 6. Évaluation : réguler le travail selon les réussites.\n• 7. Transfert : réutiliser la notion plus tard, dans un autre contexte.\n• Ensuite, les RÔLES :\n• Enseignant — DÉVOLUTION : l'élève s'approprie la situation.\n• Enseignant — INSTITUTIONNALISATION : relier les connaissances construites aux savoirs reconnus.\n• Élèves — ACTION, FORMULATION, VALIDATION : faire, mettre en mots, prouver.\n• À retenir : appropriation → recherche → mise en commun → structuration → entraînement → évaluation → transfert.",
         "tip": "Approprier, chercher, confronter, structurer, s'entraîner."
       },
       {
@@ -884,13 +886,13 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "phases_seance",
         "title": "Exercice sur ardoise — Phases et rôles",
-        "prompt": "Écris de mémoire les phases d'une séance, dans l'ordre, et les rôles de chacun.",
+        "prompt": "De mémoire, écris en trois points numérotés :\n1. Les sept phases d'une séance, dans l'ordre.\n2. Les deux gestes de l'enseignant, avec ce que chacun signifie.\n3. Les trois rôles des élèves, dans l'ordre.",
         "checklist": [
-          "Appropriation, recherche, mise en commun, structuration, entraînement, évaluation, transfert",
-          "Enseignant : dévolution et institutionnalisation",
-          "Élèves : action, formulation, validation"
+          "1. Mise en route et appropriation, recherche, mise en commun et synthèse, structuration, entraînement, évaluation, transfert",
+          "2. Enseignant : dévolution (l'élève s'approprie la situation) ; institutionnalisation (relier les connaissances construites aux savoirs reconnus)",
+          "3. Élèves : action, formulation, validation"
         ],
-        "tip": "Page blanche : écris d'abord, vérifie ensuite."
+        "tip": "Page blanche : écris d'abord, vérifie ensuite. Un point à la fois : phases, enseignant, élèves."
       }
     ]
   },
@@ -903,7 +905,7 @@ const STEPS_DATA = [
         "type": "memo",
         "tag": "Mémo — Étape 5",
         "title": "Les mots de la didactique",
-        "body": "• DIDACTIQUE DES MATHS : étude de la transmission et de l'acquisition des mathématiques, en situation scolaire.\n• APPRENTISSAGE : modification durable de compétence.\n• OBSTACLE : erreurs reproductibles et persistantes, souvent une connaissance qui a réussi dans un autre domaine.\n• ERREUR : une démarche à remettre en question. ÉCHEC : un résultat non atteint.\n• CONTRAT DIDACTIQUE : attentes mutuelles enseignant-élèves par rapport au savoir.",
+        "body": "• L'essentiel : cinq mots du cours, à ne pas confondre.\n• DIDACTIQUE DES MATHS : étude de la transmission et de l'acquisition des mathématiques, en situation scolaire.\n• APPRENTISSAGE : modification DURABLE de compétence.\n• Réussir une fois ne suffit pas.\n• OBSTACLE : erreurs reproductibles et persistantes.\n• Souvent, une connaissance qui a réussi dans un autre domaine échoue ici.\n• Ex. : appliquer aux décimaux une règle vraie pour les entiers.\n• ERREUR : une démarche à remettre en question.\n• ÉCHEC : un résultat non atteint.\n• Erreur et échec ne sont donc pas synonymes.\n• CONTRAT DIDACTIQUE : attentes mutuelles de l'enseignant et des élèves par rapport au savoir.\n• Une partie de ces attentes est implicite, jamais dite.\n• À retenir : apprentissage = durable ; obstacle = erreurs persistantes ; erreur = démarche, échec = résultat.",
         "tip": "Erreur : démarche. Échec : résultat."
       },
       {
@@ -1021,13 +1023,13 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "vocabulaire",
         "title": "Exercice sur ardoise — Bilan du parcours",
-        "prompt": "Écris de mémoire : la définition de Brun, les quatre fausses représentations de Charnay, et la différence erreur / échec.",
+        "prompt": "De mémoire, écris en trois points numérotés, uniquement sur les mots de cette étape :\n1. La différence entre erreur et échec.\n2. Ce qui caractérise un obstacle.\n3. Ce que désigne le contrat didactique.",
         "checklist": [
-          "Brun : situation initiale avec un but ; suite d'actions ; solution pas évidente mais possible à construire",
-          "Charnay : forcément numérique ; toujours une solution connue ; tous les nombres ; une seule démarche",
-          "Erreur : démarche à remettre en question. Échec : résultat non atteint"
+          "1. Erreur : une démarche à remettre en question. Échec : un résultat non atteint",
+          "2. Obstacle : des erreurs reproductibles et persistantes, souvent une connaissance qui a réussi dans un autre domaine",
+          "3. Contrat didactique : les attentes mutuelles de l'enseignant et des élèves par rapport au savoir, explicites et implicites"
         ],
-        "tip": "Page blanche : écris d'abord, vérifie ensuite."
+        "tip": "Page blanche : écris d'abord, vérifie ensuite. Erreur = démarche, échec = résultat."
       }
     ]
   }
@@ -1929,7 +1931,7 @@ const PHRASES_STEPS_DATA = [
         "type": "memo",
         "tag": "Mémo — Étape 1",
         "title": "Les critères d'un objectif",
-        "body": "• Un objectif pédagogique commence par un VERBE D'ACTION À L'INFINITIF : décrire, expliquer, appliquer, choisir, analyser, justifier...\n• Un COMPLÉMENT précise l'apprentissage attendu.\n• Il décrit un COMPORTEMENT OBSERVABLE ET MESURABLE.\n• Formulation POSITIVE, sans négation, et UNIVOQUE : une seule interprétation.",
+        "body": "• L'essentiel : un objectif dit ce que l'élève saura faire, de façon vérifiable.\n• 1. Un VERBE D'ACTION À L'INFINITIF.\n• Ex. : décrire, expliquer, appliquer, choisir, analyser, justifier...\n• 2. Un COMPLÉMENT, qui précise l'apprentissage attendu.\n• Ex. : « comparer » seul ne suffit pas ; « comparer des fractions simples », oui.\n• 3. Un COMPORTEMENT OBSERVABLE ET MESURABLE : on peut voir si l'élève y parvient.\n• 4. Une formulation POSITIVE, sans négation.\n• Ex. : « respecter les règles », plutôt que « ne pas enfreindre les règles ».\n• Et UNIVOQUE : une seule interprétation possible.\n• À retenir : infinitif + complément + observable et mesurable + positif et univoque.",
         "tip": "Infinitif, complément, observable."
       },
       {
@@ -2050,14 +2052,14 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "objectifs",
         "title": "Exercice sur ardoise — Critères d'un objectif",
-        "prompt": "Écris de mémoire les critères d'un objectif pédagogique bien formulé.",
+        "prompt": "De mémoire, écris les critères d'un objectif bien formulé, en quatre points numérotés :\n1. La forme du verbe.\n2. Le rôle du complément.\n3. Le type de comportement décrit.\n4. La formulation, en deux qualités.",
         "checklist": [
-          "Verbe d'action à l'infinitif",
-          "Complément qui précise l'apprentissage attendu",
-          "Comportement observable et mesurable",
-          "Formulation positive et univoque"
+          "1. Un verbe d'action à l'infinitif",
+          "2. Un complément qui précise l'apprentissage attendu",
+          "3. Un comportement observable et mesurable",
+          "4. Une formulation positive (sans négation) et univoque (une seule interprétation)"
         ],
-        "tip": "Page blanche : écris d'abord, vérifie ensuite."
+        "tip": "Page blanche : écris d'abord, vérifie ensuite. Infinitif, complément, observable, positif et univoque."
       }
     ]
   },
@@ -2069,8 +2071,8 @@ const PHRASES_STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 2",
-        "title": "Faire correspondre",
-        "body": "• Il ne s'agit pas d'apprendre les programmes par cœur, mais de RETROUVER un objectif dans un extrait fourni.\n• Méthode : lire l'activité (notion, tâche), vérifier le NIVEAU DE CLASSE, chercher l'objectif correspondant.\n• Une activité peut viser PLUSIEURS objectifs.",
+        "title": "Apparier : retrouver l'objectif d'une activité",
+        "body": "• L'essentiel : on n'apprend pas les programmes par cœur, on y RETROUVE l'objectif d'une activité.\n• La méthode, en trois temps :\n• 1. Lire l'activité : quelle notion ? quelle tâche est demandée ?\n• 2. Vérifier le NIVEAU DE CLASSE.\n• Le même exercice ne vise pas le même objectif selon la classe.\n• 3. Chercher, dans l'extrait de programme fourni, l'objectif qui correspond.\n• Attention : une activité peut viser PLUSIEURS objectifs.\n• À retenir : activité → niveau de classe → objectif dans l'extrait.",
         "tip": "Lire l'activité, vérifier le niveau, retrouver l'objectif."
       },
       {
@@ -2191,14 +2193,14 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "apparier",
         "title": "Exercice sur ardoise — Méthode d'appariement",
-        "prompt": "Écris de mémoire la méthode pour faire correspondre un objectif à une activité.",
+        "prompt": "De mémoire, écris la méthode d'appariement, en quatre points numérotés, dans l'ordre où on l'applique :\n1. Ce qu'on lit d'abord dans l'activité.\n2. Où l'on cherche ensuite.\n3. Ce qu'on vérifie avant de conclure.\n4. Le piège à garder en tête sur le nombre d'objectifs.",
         "checklist": [
-          "Lire l'activité : notion, tâche, niveau de classe",
-          "Chercher l'objectif dans l'extrait de programme fourni",
-          "Vérifier que l'objectif correspond au niveau de classe",
-          "Penser qu'une activité peut viser plusieurs objectifs"
+          "1. Lire l'activité : la notion en jeu et la tâche demandée",
+          "2. Chercher l'objectif correspondant dans l'extrait de programme fourni (pas apprendre les programmes par cœur)",
+          "3. Vérifier que l'objectif correspond au niveau de classe",
+          "4. Une activité peut viser plusieurs objectifs"
         ],
-        "tip": "Page blanche : écris d'abord, vérifie ensuite."
+        "tip": "Page blanche : écris d'abord, vérifie ensuite. Activité, extrait, niveau, plusieurs objectifs possibles."
       }
     ]
   },
@@ -2211,7 +2213,7 @@ const PHRASES_STEPS_DATA = [
         "type": "memo",
         "tag": "Mémo — Étape 3",
         "title": "Spécificités du cycle 1",
-        "body": "• Programme pour l'acquisition des PREMIERS OUTILS mathématiques, à l'école maternelle, fréquentation QUOTIDIENNE.\n• DÉCOUPAGE PAR ÂGE : avant 4 ans, à partir de 4 ans, à partir de 5 ans.\n• CINQ THÉMATIQUES : découvrir les nombres ; utiliser les nombres pour résoudre des problèmes ; explorer les solides et les formes planes ; explorer des grandeurs ; se familiariser avec les motifs organisés.\n• MANIPULATION et verbalisation des procédures.",
+        "body": "• L'essentiel : en maternelle, on acquiert les PREMIERS OUTILS mathématiques, au quotidien.\n• Fréquentation QUOTIDIENNE des mathématiques.\n• La grande spécificité : un DÉCOUPAGE PAR ÂGE, et non par classe.\n• Avant 4 ans, à partir de 4 ans, à partir de 5 ans.\n• Le contenu est organisé en CINQ THÉMATIQUES :\n• 1. Découvrir les nombres.\n• 2. Utiliser les nombres pour résoudre des problèmes.\n• 3. Explorer les solides et les formes planes.\n• 4. Explorer des grandeurs.\n• 5. Se familiariser avec les motifs organisés.\n• L'apprentissage passe par la MANIPULATION...\n• ...et par la verbalisation des procédures.\n• À retenir : par âge, cinq thématiques, manipuler et verbaliser, chaque jour.",
         "tip": "Par âge, cinq thématiques, manipuler et verbaliser."
       },
       {
@@ -2332,13 +2334,13 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "cycle1",
         "title": "Exercice sur ardoise — Cycle 1",
-        "prompt": "Écris de mémoire trois caractéristiques du programme de cycle 1.",
+        "prompt": "De mémoire, écris le cycle 1 en trois points numérotés :\n1. Son découpage, avec les trois repères d'âge.\n2. Ses cinq thématiques, toutes les cinq.\n3. Comment les élèves y apprennent, et à quelle fréquence.",
         "checklist": [
-          "Découpage par âge : avant 4 ans, à partir de 4 ans, à partir de 5 ans",
-          "Cinq thématiques : nombres, problèmes, solides et formes, grandeurs, motifs organisés",
-          "Manipulation et verbalisation, fréquentation quotidienne"
+          "1. Découpage par âge : avant 4 ans, à partir de 4 ans, à partir de 5 ans",
+          "2. Cinq thématiques : découvrir les nombres ; utiliser les nombres pour résoudre des problèmes ; explorer les solides et les formes planes ; explorer des grandeurs ; se familiariser avec les motifs organisés",
+          "3. Manipulation et verbalisation des procédures, fréquentation quotidienne des mathématiques"
         ],
-        "tip": "Page blanche : écris d'abord, vérifie ensuite."
+        "tip": "Page blanche : écris d'abord, vérifie ensuite. Par âge, cinq thématiques, manipuler et verbaliser."
       }
     ]
   },
@@ -2351,7 +2353,7 @@ const PHRASES_STEPS_DATA = [
         "type": "memo",
         "tag": "Mémo — Étape 4",
         "title": "Spécificités du cycle 2",
-        "body": "• Savoirs FONDAMENTAUX, enseignement explicite, structuré et progressif.\n• Du CONCRET à l'ABSTRAIT : manipuler des objets, représenter par des schémas, puis langage mathématique.\n• PRIORITÉ : numération, calcul, résolution de problèmes arithmétiques. DEUX TIERS du temps au minimum pour « Nombres, calcul et résolution de problèmes ».\n• FRACTIONS dès le CE1 ; nombres décimaux au cycle 3.\n• Automatismes et fluence en calcul mental.",
+        "body": "• L'essentiel : au cycle 2, on établit les savoirs FONDAMENTAUX, du concret vers l'abstrait.\n• Enseignement explicite, structuré et progressif.\n• La progression, du CONCRET à l'ABSTRAIT :\n• 1. Manipuler des objets.\n• 2. Représenter par des schémas.\n• 3. Passer au langage mathématique.\n• PRIORITÉ : numération, calcul, résolution de problèmes arithmétiques.\n• DEUX TIERS du temps au minimum pour « Nombres, calcul et résolution de problèmes ».\n• FRACTIONS dès le CE1.\n• Nombres décimaux : au cycle 3, pas au cycle 2.\n• Automatismes et fluence en calcul mental.\n• À retenir : concret → schémas → langage mathématique ; priorité aux nombres, deux tiers du temps.",
         "tip": "Concret, schémas, symboles. Deux tiers du temps."
       },
       {
@@ -2472,13 +2474,13 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "cycle2",
         "title": "Exercice sur ardoise — Cycle 2",
-        "prompt": "Écris de mémoire trois caractéristiques du programme de cycle 2.",
+        "prompt": "De mémoire, écris le cycle 2 en trois points numérotés :\n1. La progression du concret à l'abstrait, en trois temps.\n2. La priorité, avec la part du temps qui lui est consacrée.\n3. Deux repères : l'arrivée des fractions, et le travail du calcul mental.",
         "checklist": [
-          "Du concret à l'abstrait : manipuler, représenter, langage mathématique",
-          "Priorité numération, calcul, problèmes : deux tiers du temps au minimum",
-          "Fractions dès le CE1, automatismes et fluence en calcul mental"
+          "1. Du concret à l'abstrait : manipuler des objets, représenter par des schémas, puis langage mathématique",
+          "2. Priorité à la numération, au calcul et à la résolution de problèmes arithmétiques : deux tiers du temps au minimum pour « Nombres, calcul et résolution de problèmes »",
+          "3. Fractions dès le CE1 (décimaux au cycle 3) ; automatismes et fluence en calcul mental"
         ],
-        "tip": "Page blanche : écris d'abord, vérifie ensuite."
+        "tip": "Page blanche : écris d'abord, vérifie ensuite. Concret, schémas, symboles ; deux tiers du temps."
       }
     ]
   },
@@ -2491,7 +2493,7 @@ const PHRASES_STEPS_DATA = [
         "type": "memo",
         "tag": "Mémo — Étape 5",
         "title": "Spécificités du cycle 3",
-        "body": "• Le cycle 3 va du CM1 à la SIXIÈME : pont entre école et collège, préparation du cycle 4.\n• Nouveautés : NOMBRES DÉCIMAUX dès le CM1, initiation à l'ALGÈBRE et à la pensée informatique, PROPORTIONNALITÉ, PROBABILITÉS.\n• Résolution de problèmes CENTRALE, dans tous les domaines.\n• Pas de calculatrice personnelle au cours moyen : automatismes d'abord.",
+        "body": "• L'essentiel : le cycle 3 fait le pont entre l'école et le collège, avec de vraies nouveautés.\n• Il va du CM1 à la SIXIÈME.\n• Il prépare le cycle 4.\n• Les nouveautés, une par ligne :\n• NOMBRES DÉCIMAUX, dès le CM1.\n• Initiation à l'ALGÈBRE.\n• Initiation à la pensée informatique.\n• PROPORTIONNALITÉ.\n• PROBABILITÉS.\n• Résolution de problèmes CENTRALE, dans tous les domaines.\n• Pas de calculatrice personnelle au cours moyen : les automatismes d'abord.\n• À retenir : CM1 → sixième ; décimaux, algèbre, proportionnalité, probabilités ; problèmes au centre.",
         "tip": "CM1 à la sixième, décimaux, algèbre, probabilités."
       },
       {
@@ -2612,13 +2614,13 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "cycle3",
         "title": "Exercice sur ardoise — Les trois cycles",
-        "prompt": "Écris de mémoire deux ou trois caractéristiques de chaque cycle.",
+        "prompt": "De mémoire, écris en trois points numérotés, deux repères précis par cycle, pas plus :\n1. Cycle 1 : son découpage, et le nombre de ses thématiques.\n2. Cycle 2 : sa progression, et sa priorité chiffrée.\n3. Cycle 3 : ses bornes (de quelle classe à quelle classe), et deux de ses nouveautés au choix.",
         "checklist": [
-          "Cycle 1 : découpage par âge, cinq thématiques, manipulation et verbalisation",
-          "Cycle 2 : concret vers abstrait, priorité nombres et calcul, deux tiers du temps, fractions au CE1",
-          "Cycle 3 : CM1 à sixième, décimaux, algèbre, proportionnalité, probabilités, problèmes au centre"
+          "1. Cycle 1 : découpage par âge (avant 4 ans, à partir de 4 ans, à partir de 5 ans) ; cinq thématiques",
+          "2. Cycle 2 : du concret à l'abstrait (manipuler, représenter, langage mathématique) ; priorité numération, calcul, problèmes, deux tiers du temps au minimum",
+          "3. Cycle 3 : du CM1 à la sixième ; deux nouveautés parmi décimaux dès le CM1, algèbre, pensée informatique, proportionnalité, probabilités"
         ],
-        "tip": "Page blanche : écris d'abord, vérifie ensuite."
+        "tip": "Page blanche : écris d'abord, vérifie ensuite. Deux repères par cycle suffisent ici."
       }
     ]
   }
@@ -5263,7 +5265,7 @@ function StepPlayer({ step, totalSteps, allSteps, onClose, onComplete, onRecordR
                   )}
                 </div>
 
-                <p className="text-base sm:text-lg font-medium text-[#1C1917] leading-relaxed">{card.prompt}</p>
+                <p className="text-base sm:text-lg font-medium text-[#1C1917] leading-relaxed whitespace-pre-line">{card.prompt}</p>
 
                 {!ardoiseRevealed ? (
                   <button
